@@ -28,6 +28,8 @@ body {
 
 /* Navigation (Flexbox) */
 nav {
+  position: relative;
+  z-index: 100;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -35,6 +37,8 @@ nav {
   gap: 1rem 1.5rem;
   background-color: var(--color-primary);
   padding: 1rem 5%;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.22);
   color: var(--color-white);
 }
 
